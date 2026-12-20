@@ -10,13 +10,13 @@ def main():
 
     for target in targets:
         print(f"Target at {target}")
-        tank1.fire(*target)
-        tank2.fire(*target)
-        tank3.fire(*target)
+        tank1.engage(*target)
+        tank2.engage(*target)
+        tank3.engage(*target)
 
-    print(f"{tank1.model} fired {tank1.k_bullet_fired} bullets, hit {tank1.k_target_hit} targets.")
-    print(f"{tank2.model} fired {tank2.k_bullet_fired} bullets, hit {tank2.k_target_hit} targets.")
-    print(f"{tank3.model} fired {tank3.k_bullet_fired} bullets, hit {tank3.k_target_hit} targets.")
+    tank1.print_stats()
+    tank2.print_stats()
+    tank3.print_stats()
 
 if __name__ == "__main__":
     main()

@@ -1,4 +1,4 @@
-class StingUp:
+class StringUp:
     def __init__(self):
         self.string = ""
 
@@ -8,6 +8,6 @@ class StingUp:
     def print_upper(self):
         print(f"Upper text: {self.string.upper()}")
 
-text = StingUp()
+text = StringUp()
 text.get_string()
 text.print_upper()
